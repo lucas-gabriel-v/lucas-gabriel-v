@@ -32,6 +32,7 @@ Atuo principalmente com backend, integração entre sistemas e automação de pr
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
 
 **Frontend**
 
@@ -39,6 +40,7 @@ Atuo principalmente com backend, integração entre sistemas e automação de pr
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Automação e infraestrutura**
@@ -54,7 +56,7 @@ Atuo principalmente com backend, integração entre sistemas e automação de pr
 
 ### [Cadastro Janela para o Futuro](https://github.com/lucas-gabriel-v/janela-cadastro)
 
-Sistema de triagem, cadastro e gerenciamento de programas sociais desenvolvido para uma ONG como projeto de extensão universitária.
+Sistema de triagem, cadastro e gerenciamento de programas sociais, em uso pela Associação Janela para o Futuro, desenvolvido como projeto de extensão universitária.
 
 - Controle de concorrência com transações e advisory locks.
 - Migrações evolutivas em PostgreSQL.
@@ -75,11 +77,11 @@ Plataforma de recomendação de cafés com inteligência artificial.
 
 ### [MetalWorld](https://github.com/lucas-gabriel-v/metalworld)
 
-Jogo cooperativo desenvolvido em uma equipe de três integrantes para a ExpoTech UniFECAF.
+Jogo cooperativo desenvolvido em uma equipe de três integrantes, 2º lugar na ExpoTech 2026.2 (UniFECAF).
 
 - Liderança técnica, arquitetura extensível e integração via pull requests.
 - Pipeline de integração contínua no GitHub Actions.
-- 216 verificações automatizadas de integração em modo headless.
+- 237 verificações automatizadas de integração em modo headless.
 
 `Godot 4` `GDScript` `GitHub Actions`
 
